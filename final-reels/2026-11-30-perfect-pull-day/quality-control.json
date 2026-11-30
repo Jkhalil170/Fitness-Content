@@ -1,0 +1,33 @@
+{
+  "title": "Perfect pull day",
+  "duration_seconds": 6.8,
+  "frame_count": 204,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709; full-range source correctly converted to limited-range",
+  "five_exercises": [
+    "Lat Pulldown",
+    "Standing Dumbbell Curl",
+    "Cable Row",
+    "Incline Dumbbell Curl",
+    "Cable Pullover"
+  ],
+  "reveal_times_seconds": [
+    0,
+    1.6,
+    3,
+    4.033333333333333,
+    5.666666666666667
+  ],
+  "prior_items_remain_visible": true,
+  "title_visible_throughout": true,
+  "layout_overflow": false,
+  "continuous_full_frame_source": true,
+  "original_audio_correlation": 0.9999283184892385,
+  "repeated_presenter_frames": 0,
+  "no_new_voice_music_or_subtitles": true,
+  "full_decode_pass": true,
+  "sha256": "c237c71d97712ea6f4ac27ae5c7eae1a0af46008f3ac0e28dcf7c632409c3d56",
+  "bytes": 10236638
+}

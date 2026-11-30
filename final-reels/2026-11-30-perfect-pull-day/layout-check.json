@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Perfect pull day",
+    "overflow": false,
+    "box": {
+      "x": 90,
+      "y": 110,
+      "width": 900,
+      "height": 115,
+      "top": 110,
+      "right": 990,
+      "bottom": 225,
+      "left": 90
+    }
+  },
+  {
+    "text": "1) Lat Pulldown",
+    "overflow": false,
+    "box": {
+      "x": 120,
+      "y": 1200,
+      "width": 870,
+      "height": 105,
+      "top": 1200,
+      "right": 990,
+      "bottom": 1305,
+      "left": 120
+    }
+  },
+  {
+    "text": "2) Standing Dumbbell Curl",
+    "overflow": false,
+    "box": {
+      "x": 120,
+      "y": 1305,
+      "width": 870,
+      "height": 105,
+      "top": 1305,
+      "right": 990,
+      "bottom": 1410,
+      "left": 120
+    }
+  },
+  {
+    "text": "3) Cable Row",
+    "overflow": false,
+    "box": {
+      "x": 120,
+      "y": 1410,
+      "width": 870,
+      "height": 105,
+      "top": 1410,
+      "right": 990,
+      "bottom": 1515,
+      "left": 120
+    }
+  },
+  {
+    "text": "4) Incline Dumbbell Curl",
+    "overflow": false,
+    "box": {
+      "x": 120,
+      "y": 1515,
+      "width": 870,
+      "height": 105,
+      "top": 1515,
+      "right": 990,
+      "bottom": 1620,
+      "left": 120
+    }
+  },
+  {
+    "text": "5) Cable Pullover",
+    "overflow": false,
+    "box": {
+      "x": 120,
+      "y": 1620,
+      "width": 870,
+      "height": 105,
+      "top": 1620,
+      "right": 990,
+      "bottom": 1725,
+      "left": 120
+    }
+  }
+]

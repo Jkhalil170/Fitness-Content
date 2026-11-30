@@ -1,0 +1,41 @@
+{
+  "title": "Perfect pull day",
+  "duration": 6.8,
+  "fps": 30,
+  "items": [
+    {
+      "number": 1,
+      "text": "Lat Pulldown",
+      "start": 0,
+      "spoken_end": 1.34
+    },
+    {
+      "number": 2,
+      "text": "Standing Dumbbell Curl",
+      "start": 1.6,
+      "spoken_end": 2.68
+    },
+    {
+      "number": 3,
+      "text": "Cable Row",
+      "start": 3,
+      "spoken_end": 3.62
+    },
+    {
+      "number": 4,
+      "text": "Incline Dumbbell Curl",
+      "start": 4.033333333333333,
+      "spoken_end": 5.28
+    },
+    {
+      "number": 5,
+      "text": "Cable Pullover",
+      "start": 5.666666666666667,
+      "spoken_end": 6.56
+    }
+  ],
+  "source": "/workspace/attachments/d0a8beb2-89ef-4ee5-889c-78a5bc0090b0/249fd654a1b147f2834a313152ac0155.MP4",
+  "reference": "/workspace/attachments/7f602218-3ea2-4045-bf5b-c6911af5281f/SnapInsta.to_AQMQ6ln4GaU7lAZwDyta8FvvjBeMlIuH0RPLJLiwJ1aaN9AGBCEeGTcETAzuDQ0cejOq8S598R_DGjJrzsfXoi-5MB8-Q4gcnnaB8mA.MP4",
+  "continuous_source_footage": true,
+  "original_audio": true
+}

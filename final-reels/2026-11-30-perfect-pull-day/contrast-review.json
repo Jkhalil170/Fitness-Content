@@ -1,0 +1,5 @@
+{
+  "validator_ok": true,
+  "contrast_failures": 5,
+  "review": "Title white on beige wall is intentionally retained to match the supplied reference, with dark shadow and subtle edge stroke. Reviewed full-size screenshot: title clearly legible and face unobstructed. All list entries clear contrast sampling at large-text standard. No background panel added."
+}

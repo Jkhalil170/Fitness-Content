@@ -1,0 +1,92 @@
+[
+  {
+    "t": 0,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown"
+    ]
+  },
+  {
+    "t": 1.5,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown"
+    ]
+  },
+  {
+    "t": 1.7,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl"
+    ]
+  },
+  {
+    "t": 2.9,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl"
+    ]
+  },
+  {
+    "t": 3.1,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row"
+    ]
+  },
+  {
+    "t": 4,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row"
+    ]
+  },
+  {
+    "t": 4.1,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row",
+      "4) Incline Dumbbell Curl"
+    ]
+  },
+  {
+    "t": 5.6,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row",
+      "4) Incline Dumbbell Curl"
+    ]
+  },
+  {
+    "t": 5.8,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row",
+      "4) Incline Dumbbell Curl",
+      "5) Cable Pullover"
+    ]
+  },
+  {
+    "t": 6.7,
+    "title": "1",
+    "visible": [
+      "1) Lat Pulldown",
+      "2) Standing Dumbbell Curl",
+      "3) Cable Row",
+      "4) Incline Dumbbell Curl",
+      "5) Cable Pullover"
+    ]
+  }
+]
