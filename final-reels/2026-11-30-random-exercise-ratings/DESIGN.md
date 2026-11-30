@@ -1,0 +1,9 @@
+# Rating Random exercises — reference match
+
+Original full-frame talking head over natural wood wall. Match the supplied sample’s bold uppercase condensed exercise title, lower-center rounded photographic exercise frame, and large white rating that appears as Joseph speaks the score. Opening title exactly “Rating Random exercises” in black bold sans on a compact white banner below face, displayed only at start as sample. New realistic generated gym photographs; never copy sample assets.
+
+1080x1920; opening banner x115 y1070 w850 h90 (Montserrat 700 54px); exercise labels x100 y1170 w880 h100, Bebas Neue 82px white with dark shadow, maximum two lines. Card x135 y1280 w810 h500, radius36. Rating centered on card, Bebas Neue 205px white with restrained dark outline/shadow. Never cover eyes or mouth. No explanation subtitles because sample has only exercise labels and scores.
+
+Distinct frame colors for eight items: cyan #27D5F2, rose #FF629B, amber #FFB23E, lavender #A88AFF, mint #28D9B4, orchid #F06CE9, gold #E4C84E, blue #589CFF. Neutral #111111 shadow and #FFFFFF text. Rating adds soft corresponding glow; no original red/green scoring system. Photographs enter via quick small-scale pop, title quick opacity reveal, score a subtle pop at spoken rating. No zoom/crop or crossfading the presenter’s face; source edits occur at natural pauses. One continuous camera scene with eight overlay states, reference-style direct state changes.
+
+Nova Kokoro af_nova same model, speed .95, and configuration as earlier sample. Narrator only exercise names. Original explanations/rating retained. New procedural short pop-whoosh per photo, not the reference sound. All narration overlays moving footage at normal speed. Remove accidental7/10, duplicate4/10, long dead spaces. Preserve sentence ends. HLG source properly tone mapped to SDRRec709 without cosmetic changes. All originals/previous renders preserved.

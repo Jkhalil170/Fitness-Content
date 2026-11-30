@@ -1,0 +1,12 @@
+{
+  "voice": "af_nova",
+  "same_voice_as_previous_sample": true,
+  "model": "Kokoro v1.0 82M ONNX",
+  "speed": 0.95,
+  "sentence_pause": 0.4,
+  "text": "Incline dumbbell press. Tricep kickbacks. Dumbbell shrugs. Lat pulldowns. Leg extensions. Concentration curls. Dumbbell lateral raises. Smith machine squats.",
+  "model_license": "Apache-2.0",
+  "runner_license": "MIT",
+  "paid_services_used": false,
+  "generated_together_then_split": true
+}

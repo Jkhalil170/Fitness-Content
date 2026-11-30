@@ -1,0 +1,42 @@
+[
+  {
+    "item": 1,
+    "additional_constant_gain_db": -5.199999999999999,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 2,
+    "additional_constant_gain_db": -3.6000000000000014,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 3,
+    "additional_constant_gain_db": -5.68,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 4,
+    "additional_constant_gain_db": -4.649999999999999,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 5,
+    "additional_constant_gain_db": -4.0,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 6,
+    "additional_constant_gain_db": -5.52,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 7,
+    "additional_constant_gain_db": -5.5,
+    "target_lufs": -23.5
+  },
+  {
+    "item": 8,
+    "additional_constant_gain_db": -4.850000000000001,
+    "target_lufs": -23.5
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "title": "Rating Random exercises",
+  "duration_seconds": 66.13333333333334,
+  "frame_count": 1984,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709, HLG source tone mapped",
+  "source_resolution": "486x864 compressed uploads, upscaled for standard portrait export",
+  "voice": "Kokoro af_nova, same voice as prior Nova sample",
+  "AI_only_exercise_names": true,
+  "original_ratings_and_explanations": true,
+  "scores": [
+    10,
+    2,
+    7,
+    10,
+    9,
+    4,
+    9,
+    8
+  ],
+  "removed": [
+    "accidental 7/10 in IMG6375 around49s",
+    "incomplete first 4/10 take around23s",
+    "long inter-sentence dead spaces",
+    "abandoned Simple effective take before complete second take"
+  ],
+  "photos": "8 newly generated realistic gym exercise photographs",
+  "colored_frames": "8 distinct cyan/rose/amber/lavender/mint/orchid/gold/blue borders",
+  "sound_effect": "Original synthesized pop-whoosh; no reference audio copied",
+  "narration_not_overlapping_host": true,
+  "all_announcements_over_moving_source": true,
+  "frame_holds_added": false,
+  "longest_identical_presenter_run_frames": 1,
+  "audio_mix_export_correlation": 0.9997835193701607,
+  "decode_pass": true,
+  "sha256": "81b421af50e733bb373eb7d85e7896713ef85952c6b0e79d22a529e7aa946105",
+  "bytes": 47418416
+}

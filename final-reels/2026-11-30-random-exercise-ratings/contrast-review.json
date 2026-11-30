@@ -1,0 +1,37 @@
+{
+  "validator_ok": true,
+  "overflow_and_structure_errors": [],
+  "near_threshold_contrast_samples": [
+    {
+      "time": 6.613,
+      "selector": "#exercise-1",
+      "text": "INCLINE DUMBBELL PRESS",
+      "ratio": 2.97,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(91,72,59)",
+      "bg": "rgb(182,144,118)"
+    },
+    {
+      "time": 19.84,
+      "selector": "#exercise-2",
+      "text": "TRICEP KICKBACKS",
+      "ratio": 2.95,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(99,69,53)",
+      "bg": "rgb(198,137,105)"
+    },
+    {
+      "time": 59.52,
+      "selector": "#exercise-8",
+      "text": "SMITH MACHINE SQUATS",
+      "ratio": 2.96,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(93,73,52)",
+      "bg": "rgb(185,145,104)"
+    }
+  ],
+  "review": "Three white exercise headers sample at 2.95\u20132.97 versus 3.0 large-text threshold on the wood background; dark stroke/shadow clearly separates them. Actual opening and final exported frames reviewed at full size. Reference-style white headings preserved without adding a panel."
+}
