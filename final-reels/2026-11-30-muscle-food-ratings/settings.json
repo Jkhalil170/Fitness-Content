@@ -1,0 +1,11 @@
+{
+  "voice": "af_nova",
+  "model": "Kokoro v1.0 82M ONNX",
+  "speed": 0.95,
+  "conditioning_style": 102,
+  "context_strategy": "Generate each food as final sentence after neutral context, then remove context; no next-food tail can bleed in",
+  "model_license": "Apache-2.0",
+  "runner_license": "MIT",
+  "paid_services_used": false,
+  "AI_only_food_names": true
+}

@@ -1,0 +1,287 @@
+{
+  "fps": 30,
+  "frames": 804,
+  "duration": 26.8,
+  "items": [
+    {
+      "number": 1,
+      "name": "Avocado",
+      "score": 2,
+      "start": 0.0,
+      "voice_duration": 0.9,
+      "rating_start": 1.0,
+      "score_reveal": 1.1400000000000001,
+      "end": 3.3
+    },
+    {
+      "number": 2,
+      "name": "Shrimp",
+      "score": 9,
+      "start": 3.3,
+      "voice_duration": 0.54,
+      "rating_start": 3.966666666666667,
+      "score_reveal": 4.1066666666666665,
+      "end": 5.033333333333333
+    },
+    {
+      "number": 3,
+      "name": "Chicken breast",
+      "score": 10,
+      "start": 5.033333333333333,
+      "voice_duration": 1.04,
+      "rating_start": 6.2,
+      "score_reveal": 6.34,
+      "end": 11.5
+    },
+    {
+      "number": 4,
+      "name": "Protein bars",
+      "score": 5,
+      "start": 11.5,
+      "voice_duration": 1.16,
+      "rating_start": 12.766666666666667,
+      "score_reveal": 12.906666666666668,
+      "end": 15.5
+    },
+    {
+      "number": 5,
+      "name": "Eggs",
+      "score": 7.5,
+      "start": 15.5,
+      "voice_duration": 0.72,
+      "rating_start": 16.333333333333332,
+      "score_reveal": 16.473333333333333,
+      "end": 17.966666666666665
+    },
+    {
+      "number": 6,
+      "name": "Walnuts",
+      "score": 4,
+      "start": 17.966666666666665,
+      "voice_duration": 0.88,
+      "rating_start": 18.966666666666665,
+      "score_reveal": 19.106666666666666,
+      "end": 24.333333333333332
+    },
+    {
+      "number": 7,
+      "name": "Cottage cheese",
+      "score": 7,
+      "start": 24.333333333333332,
+      "voice_duration": 1.13,
+      "rating_start": 25.566666666666666,
+      "score_reveal": 25.706666666666667,
+      "end": 26.8
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "item": 1,
+      "source_start": 1.5499999999999998,
+      "source_end": 2.55,
+      "frames": 30,
+      "start_frame": 0,
+      "duration": 1.0,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 1,
+      "item": 1,
+      "source_start": 2.55,
+      "source_end": 3.583333333333333,
+      "frames": 31,
+      "start_frame": 30,
+      "duration": 1.0333333333333334,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 2,
+      "item": 1,
+      "source_start": 3.94,
+      "source_end": 5.206666666666667,
+      "frames": 38,
+      "start_frame": 61,
+      "duration": 1.2666666666666666,
+      "waiting": false,
+      "purpose": "explanation"
+    },
+    {
+      "index": 3,
+      "item": 2,
+      "source_start": 9.013333333333334,
+      "source_end": 9.68,
+      "frames": 20,
+      "start_frame": 99,
+      "duration": 0.6666666666666666,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 4,
+      "item": 2,
+      "source_start": 9.68,
+      "source_end": 10.746666666666666,
+      "frames": 32,
+      "start_frame": 119,
+      "duration": 1.0666666666666667,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 5,
+      "item": 3,
+      "source_start": 14.633333333333335,
+      "source_end": 15.8,
+      "frames": 35,
+      "start_frame": 151,
+      "duration": 1.1666666666666667,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 6,
+      "item": 3,
+      "source_start": 15.8,
+      "source_end": 17.066666666666666,
+      "frames": 38,
+      "start_frame": 186,
+      "duration": 1.2666666666666666,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 7,
+      "item": 3,
+      "source_start": 24.33,
+      "source_end": 28.36333333333333,
+      "frames": 121,
+      "start_frame": 224,
+      "duration": 4.033333333333333,
+      "waiting": false,
+      "purpose": "explanation"
+    },
+    {
+      "index": 8,
+      "item": 4,
+      "source_start": 32.78333333333333,
+      "source_end": 34.05,
+      "frames": 38,
+      "start_frame": 345,
+      "duration": 1.2666666666666666,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 9,
+      "item": 4,
+      "source_start": 34.05,
+      "source_end": 35.15,
+      "frames": 33,
+      "start_frame": 383,
+      "duration": 1.1,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 10,
+      "item": 4,
+      "source_start": 37.87,
+      "source_end": 39.50333333333333,
+      "frames": 49,
+      "start_frame": 416,
+      "duration": 1.6333333333333333,
+      "waiting": false,
+      "purpose": "explanation"
+    },
+    {
+      "index": 11,
+      "item": 5,
+      "source_start": 43.876666666666665,
+      "source_end": 44.71,
+      "frames": 25,
+      "start_frame": 465,
+      "duration": 0.8333333333333334,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 12,
+      "item": 5,
+      "source_start": 44.71,
+      "source_end": 46.343333333333334,
+      "frames": 49,
+      "start_frame": 490,
+      "duration": 1.6333333333333333,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 13,
+      "item": 6,
+      "source_start": 56.5,
+      "source_end": 57.5,
+      "frames": 30,
+      "start_frame": 539,
+      "duration": 1.0,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 14,
+      "item": 6,
+      "source_start": 57.5,
+      "source_end": 58.666666666666664,
+      "frames": 35,
+      "start_frame": 569,
+      "duration": 1.1666666666666667,
+      "waiting": false,
+      "purpose": "rating"
+    },
+    {
+      "index": 15,
+      "item": 6,
+      "source_start": 63.64,
+      "source_end": 67.84,
+      "frames": 126,
+      "start_frame": 604,
+      "duration": 4.2,
+      "waiting": false,
+      "purpose": "explanation"
+    },
+    {
+      "index": 16,
+      "item": 7,
+      "source_start": 71.68666666666667,
+      "source_end": 72.92,
+      "frames": 37,
+      "start_frame": 730,
+      "duration": 1.2333333333333334,
+      "waiting": true,
+      "purpose": "AI announcement"
+    },
+    {
+      "index": 17,
+      "item": 7,
+      "source_start": 72.92,
+      "source_end": 74.15333333333334,
+      "frames": 37,
+      "start_frame": 767,
+      "duration": 1.2333333333333334,
+      "waiting": false,
+      "purpose": "rating"
+    }
+  ],
+  "removed": [
+    "Abandoned chicken explanation at21.4\u201323.9s; full second take kept",
+    "extra9/10 at78s after intended cottage cheese7/10",
+    "long dead spaces and off-camera waiting moments"
+  ],
+  "title_lines": [
+    "Transformation Coach Ranks",
+    "Foods for Building Muscle"
+  ],
+  "voice": "af_nova"
+}

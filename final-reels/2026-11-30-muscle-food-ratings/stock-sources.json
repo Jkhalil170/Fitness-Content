@@ -1,0 +1,15 @@
+{
+  "license": "Pexels License — free commercial social-media use and editing; https://www.pexels.com/license/",
+  "attribution_required": false,
+  "assets": [
+    {"food":"Avocado","id":"7613416","creator":"Los Muertos Crew","url":"https://www.pexels.com/video/a-person-slicing-a-ripe-avocado-7613416/","selected_start_seconds":26},
+    {"food":"Shrimp","id":"9011512","creator":"Kindel Media","url":"https://www.pexels.com/video/time-lapse-of-shrimps-cooking-on-a-flattop-grill-9011512/","selected_start_seconds":8},
+    {"food":"Chicken breast","id":"6107299","creator":"alleksana","url":"https://www.pexels.com/video/person-eating-a-sliced-chicken-breast-6107299/","selected_start_seconds":2},
+    {"food":"Protein bars","id":"7815857","creator":"Taryn Elliott","url":"https://www.pexels.com/video/close-up-view-of-a-man-eating-an-energy-bar-7815857/","selected_start_seconds":0,"note":"Generic snack/energy-bar illustrative footage; no brand nutrition claim."},
+    {"food":"Eggs","id":"6288841","creator":"Klaus Nielsen","url":"https://www.pexels.com/video/eggshell-being-opened-in-frying-pan-6288841/","selected_start_seconds":3},
+    {"food":"Walnuts","id":"6268977","creator":"Masha Glazova","url":"https://www.pexels.com/video/close-up-shot-of-walnuts-6268977/","selected_start_seconds":1},
+    {"food":"Cottage cheese","type":"Original generated realistic still with 4.5% camera push","live_action":false,"user_informed_of_fallback":true}
+  ],
+  "paid_apis_used": false,
+  "standalone_stock_footage_redistributed": false
+}

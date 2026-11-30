@@ -1,0 +1,87 @@
+{
+  "title_lines": [
+    "Transformation Coach Ranks",
+    "Foods for Building Muscle"
+  ],
+  "title_visible_first_to_last": true,
+  "duration_seconds": 26.8,
+  "frame_count": 804,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709; HLG source tone mapped",
+  "voice": "Kokoro af_nova (Nova), same American voice previously chosen",
+  "AI_only_food_names": true,
+  "scores": [
+    2,
+    9,
+    10,
+    5,
+    7.5,
+    4,
+    7
+  ],
+  "original_ratings_and_explanations_retained": true,
+  "removed": [
+    "Abandoned chicken explanation at21.4\u201323.9s; full second take kept",
+    "extra9/10 at78s after intended cottage cheese7/10",
+    "long dead spaces and off-camera waiting moments"
+  ],
+  "subtitle_groups": 14,
+  "subtitle_style": "Short sentence-case white groups above food insert; no colored highlights; food labels and score overlays caption names and ratings as in reference",
+  "plain_rounded_food_inserts": true,
+  "real_moving_stock_foods": 6,
+  "cottage_cheese_fallback": "Generated realistic still with gentle camera push, not live action; user informed",
+  "moving_presenter_during_AI": [
+    {
+      "food": 1,
+      "normal_speed_source_start": 1.5499999999999998,
+      "duration": 1.0,
+      "average_presenter_change_between_frames": 1.0948850574712643
+    },
+    {
+      "food": 2,
+      "normal_speed_source_start": 9.013333333333334,
+      "duration": 0.6666666666666666,
+      "average_presenter_change_between_frames": 0.7851315789473684
+    },
+    {
+      "food": 3,
+      "normal_speed_source_start": 14.633333333333335,
+      "duration": 1.1666666666666667,
+      "average_presenter_change_between_frames": 2.5316666666666667
+    },
+    {
+      "food": 4,
+      "normal_speed_source_start": 32.78333333333333,
+      "duration": 1.2666666666666666,
+      "average_presenter_change_between_frames": 2.3774324324324323
+    },
+    {
+      "food": 5,
+      "normal_speed_source_start": 43.876666666666665,
+      "duration": 0.8333333333333334,
+      "average_presenter_change_between_frames": 0.8458333333333333
+    },
+    {
+      "food": 6,
+      "normal_speed_source_start": 56.5,
+      "duration": 1.0,
+      "average_presenter_change_between_frames": 0.8550862068965517
+    },
+    {
+      "food": 7,
+      "normal_speed_source_start": 71.68666666666667,
+      "duration": 1.2333333333333334,
+      "average_presenter_change_between_frames": 0.7835185185185185
+    }
+  ],
+  "longest_identical_presenter_run_frames": 1,
+  "exported_presenter_vs_moving_source_mean_error": 0.3103834991708126,
+  "audio_mix_export_correlation": 0.9996844598185697,
+  "no_voice_overlap": true,
+  "paid_apis_used": false,
+  "decode_pass": true,
+  "sha256": "d3ad4c34eef043abb107b169cb81eb2be7c724060db297babe5becae1da6493a",
+  "bytes": 31578729
+}

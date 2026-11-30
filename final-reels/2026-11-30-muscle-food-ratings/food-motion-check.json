@@ -1,0 +1,37 @@
+[
+  {
+    "food": "Avocado",
+    "moving_insert_frame_change": 0.5843833391344704,
+    "type": "live action stock"
+  },
+  {
+    "food": "Shrimp",
+    "moving_insert_frame_change": 1.965285996055227,
+    "type": "live action stock"
+  },
+  {
+    "food": "Chicken breast",
+    "moving_insert_frame_change": 0.25717962706506076,
+    "type": "live action stock"
+  },
+  {
+    "food": "Protein bars",
+    "moving_insert_frame_change": 1.625147928994083,
+    "type": "live action stock"
+  },
+  {
+    "food": "Eggs",
+    "moving_insert_frame_change": 0.35725647388178405,
+    "type": "live action stock"
+  },
+  {
+    "food": "Walnuts",
+    "moving_insert_frame_change": 6.4719079736831215,
+    "type": "live action stock"
+  },
+  {
+    "food": "Cottage cheese",
+    "moving_insert_frame_change": 0.6121665109519361,
+    "type": "generated image with camera push"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "name": "Avocado",
+    "duration": 0.9,
+    "context_cut": 1.74,
+    "gain_db": 4.719999999999999,
+    "transcript": "Avocado",
+    "words": [
+      {
+        "word": "Avocado",
+        "start": 0.0,
+        "end": 0.66
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Shrimp",
+    "duration": 0.54,
+    "context_cut": 1.8399999999999999,
+    "gain_db": 6.059999999999999,
+    "transcript": "Shrimp.",
+    "words": [
+      {
+        "word": "Shrimp.",
+        "start": 0.0,
+        "end": 0.32
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Chicken breast",
+    "duration": 1.04,
+    "context_cut": 1.6199999999999999,
+    "gain_db": 4.07,
+    "transcript": "chicken breast.",
+    "words": [
+      {
+        "word": "chicken",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "word": "breast.",
+        "start": 0.32,
+        "end": 0.72
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "name": "Protein bars",
+    "duration": 1.16,
+    "context_cut": 1.66,
+    "gain_db": 4.23,
+    "transcript": "protein bars.",
+    "words": [
+      {
+        "word": "protein",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "bars.",
+        "start": 0.42,
+        "end": 0.8
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Eggs",
+    "duration": 0.72,
+    "context_cut": 1.9,
+    "gain_db": 4.25,
+    "transcript": "EGGS",
+    "words": [
+      {
+        "word": "EGGS",
+        "start": 0.0,
+        "end": 0.7
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Walnuts",
+    "duration": 0.88,
+    "context_cut": 1.74,
+    "gain_db": 4.48,
+    "transcript": "Walnuts",
+    "words": [
+      {
+        "word": "Walnuts",
+        "start": 0.0,
+        "end": 0.64
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Cottage cheese",
+    "duration": 1.13,
+    "context_cut": 1.64,
+    "gain_db": 5.640000000000001,
+    "transcript": "Cottage cheese.",
+    "words": [
+      {
+        "word": "Cottage",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "cheese.",
+        "start": 0.36,
+        "end": 0.76
+      }
+    ]
+  }
+]

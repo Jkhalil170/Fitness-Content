@@ -1,0 +1,184 @@
+[
+  {
+    "t": 1.34,
+    "visibleFoods": [
+      "food-state-1"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 4.306666666666667,
+    "visibleFoods": [
+      "food-state-2"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 6.54,
+    "visibleFoods": [
+      "food-state-3"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 13.106666666666667,
+    "visibleFoods": [
+      "food-state-4"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 16.673333333333332,
+    "visibleFoods": [
+      "food-state-5"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 19.306666666666665,
+    "visibleFoods": [
+      "food-state-6"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 25.906666666666666,
+    "visibleFoods": [
+      "food-state-7"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 8.8,
+    "visibleFoods": [
+      "food-state-3"
+    ],
+    "visibleCaptions": [
+      "has almost 40"
+    ],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 26.6,
+    "visibleFoods": [
+      "food-state-7"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  },
+  {
+    "t": 0.3,
+    "visibleFoods": [
+      "food-state-1"
+    ],
+    "visibleCaptions": [],
+    "titles": [
+      {
+        "text": "Transformation Coach Ranks",
+        "opacity": "1"
+      },
+      {
+        "text": "Foods for Building Muscle",
+        "opacity": "1"
+      }
+    ],
+    "overflows": []
+  }
+]
