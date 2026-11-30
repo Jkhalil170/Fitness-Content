@@ -1,0 +1,39 @@
+{
+  "only_change": "Subtitle: in 200 calories.",
+  "duration_seconds": 26.8,
+  "frame_count": 804,
+  "audio_bit_identical": true,
+  "same_narration_foods_scores_title_and_timing": true,
+  "visual_comparison": [
+    {
+      "frame": 24,
+      "unchanged_pixels_mean_error": 0.9690864519032922
+    },
+    {
+      "frame": 220,
+      "unchanged_pixels_mean_error": 0.9909792952674897
+    },
+    {
+      "frame": 305,
+      "unchanged_pixels_mean_error": 0.9456455761316872
+    },
+    {
+      "frame": 320,
+      "unchanged_pixels_mean_error": 0.9416012643059808
+    },
+    {
+      "frame": 341,
+      "unchanged_pixels_mean_error": 0.9558280285493828
+    },
+    {
+      "frame": 550,
+      "unchanged_pixels_mean_error": 1.0045814043209877
+    },
+    {
+      "frame": 780,
+      "unchanged_pixels_mean_error": 1.005925925925926
+    }
+  ],
+  "sha256": "5e0badc012f91414f0def57da2dc6f2a35e1f5cd5711cd261593d1a30a95e74a",
+  "bytes": 34157048
+}

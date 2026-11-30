@@ -1,0 +1,14 @@
+{
+  "change": "and 200 calories. \u2192 in 200 calories.",
+  "subtitle_interval_seconds": [
+    10.1666666667,
+    11.3466666667
+  ],
+  "corrected_visible_frames": [
+    306,
+    340
+  ],
+  "audio_changed": false,
+  "other_visual_or_timing_changes": false,
+  "source_version": "muscle-food-ratings-v1"
+}
