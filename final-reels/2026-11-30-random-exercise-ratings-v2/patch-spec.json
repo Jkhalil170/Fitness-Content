@@ -1,0 +1,36 @@
+{
+  "source_export": "/workspace/work/random-exercise-ratings/delivery/rating-random-exercises-nova-v1.mp4",
+  "opening_title_lines": [
+    "Rating Random Exercises",
+    "*My Honest Scores*"
+  ],
+  "title_position": [
+    115,
+    1070,
+    850,
+    90
+  ],
+  "title_visible_interval": [
+    0,
+    3
+  ],
+  "removed_source_export_frames": [
+    381,
+    500
+  ],
+  "removed_source_export_seconds": [
+    12.7,
+    16.666666666666668
+  ],
+  "reason": "Abandoned first kickbacks explanation; complete second take retained",
+  "shrugs_original_global_mute_seconds": [
+    23.05166666666667,
+    23.156666666666666
+  ],
+  "shrugs_new_start": 18.200000000000003,
+  "voice_regenerated": false,
+  "other_edits": false,
+  "frames": 1865,
+  "duration": 62.166666666666664,
+  "fps": 30
+}

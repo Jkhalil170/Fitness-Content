@@ -1,0 +1,85 @@
+{
+  "duration": 62.166666666666664,
+  "frames": 1865,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "color": "SDR Rec709",
+  "requested_changes_only": true,
+  "opening_title_lines": [
+    "Rating Random Exercises",
+    "*My Honest Scores*"
+  ],
+  "removed_abandoned_take_seconds": [
+    12.7,
+    16.666666666666668
+  ],
+  "complete_correct_take_retained": true,
+  "shrugs_tail_trimmed_after_seconds": 0.885,
+  "voice_regenerated": false,
+  "unchanged_visual_frame_checks": [
+    {
+      "new_frame": 24,
+      "source_frame": 24,
+      "mean_pixel_error_outside_requested_title": 0.8969932271902878
+    },
+    {
+      "new_frame": 96,
+      "source_frame": 96,
+      "mean_pixel_error_outside_requested_title": 0.7935384516460905
+    },
+    {
+      "new_frame": 300,
+      "source_frame": 300,
+      "mean_pixel_error_outside_requested_title": 0.8480381944444444
+    },
+    {
+      "new_frame": 381,
+      "source_frame": 500,
+      "mean_pixel_error_outside_requested_title": 0.6314874292695474
+    },
+    {
+      "new_frame": 480,
+      "source_frame": 599,
+      "mean_pixel_error_outside_requested_title": 0.873671875
+    },
+    {
+      "new_frame": 590,
+      "source_frame": 709,
+      "mean_pixel_error_outside_requested_title": 0.8493253279320988
+    },
+    {
+      "new_frame": 810,
+      "source_frame": 929,
+      "mean_pixel_error_outside_requested_title": 0.8698693094135802
+    },
+    {
+      "new_frame": 1100,
+      "source_frame": 1219,
+      "mean_pixel_error_outside_requested_title": 0.8697635352366255
+    },
+    {
+      "new_frame": 1400,
+      "source_frame": 1519,
+      "mean_pixel_error_outside_requested_title": 0.8824066036522634
+    },
+    {
+      "new_frame": 1800,
+      "source_frame": 1919,
+      "mean_pixel_error_outside_requested_title": 0.8535611175411523
+    }
+  ],
+  "audio_export_correlation": 0.999941175672036,
+  "audio_wording_checks": [
+    {
+      "clip": "correct",
+      "transcript": "Gravity makes the exercise easiest at the bottom so there's barely any tension at the stretched position"
+    },
+    {
+      "clip": "shrugs-corrected",
+      "transcript": "Dumbbell Shrugs"
+    }
+  ],
+  "full_decode": true,
+  "sha256": "7c0276f0f9ced4db00d13dd619bdd828d0c43488ffbe3af8b4aed203cba71735",
+  "bytes": 48094179
+}
