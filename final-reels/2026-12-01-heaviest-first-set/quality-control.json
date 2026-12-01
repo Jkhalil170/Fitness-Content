@@ -1,0 +1,92 @@
+{
+  "title": "Your first set should ALWAYS be your heaviest set",
+  "title_persistent_first_to_last": true,
+  "duration_seconds": 39.46666666666667,
+  "original_duration_seconds": 127.896667,
+  "frames": 1184,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709; original compressed source appearance preserved; no tone mapping or creative grading",
+  "normal_speed_original_speech": true,
+  "AI_voice_used": false,
+  "music_added": false,
+  "subtitle_groups": 35,
+  "subtitle_style": "Bold white, dark outline, below face and above lower platform controls",
+  "retained_source_ranges": [
+    [
+      0.51,
+      4.476666666666667
+    ],
+    [
+      9.9,
+      12.133333333333333
+    ],
+    [
+      16.1,
+      18.933333333333334
+    ],
+    [
+      28.36,
+      31.526666666666667
+    ],
+    [
+      45.17,
+      47.53666666666667
+    ],
+    [
+      50.07,
+      51.47
+    ],
+    [
+      57.75,
+      61.71666666666667
+    ],
+    [
+      64.81,
+      66.14333333333333
+    ],
+    [
+      77.25,
+      78.91666666666667
+    ],
+    [
+      82.73,
+      85.46333333333334
+    ],
+    [
+      89.84,
+      92.74000000000001
+    ],
+    [
+      99.13,
+      102.36333333333333
+    ],
+    [
+      110.58,
+      113.61333333333333
+    ],
+    [
+      116.87,
+      119.53666666666668
+    ],
+    [
+      124.13,
+      126.09666666666666
+    ]
+  ],
+  "mistakes_removed": [
+    "Long waiting gaps",
+    "Incomplete first why-waste-that take",
+    "Abandoned You-start take",
+    "Incomplete first warmup/heaviest-set take",
+    "Incomplete stop-saving take"
+  ],
+  "longest_identical_presenter_run_frames": 1,
+  "face_vs_retained_source_mean_error": 2.3846059838247338,
+  "audio_export_correlation": 0.9999866779313703,
+  "decode_pass": true,
+  "original_preserved": true,
+  "sha256": "a2c746232a54c717d88fd1c7de10da253f064ccc71ac500e468421efcc98885b",
+  "bytes": 34052402
+}
