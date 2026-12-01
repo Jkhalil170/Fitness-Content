@@ -1,0 +1,23 @@
+{
+  "duration_seconds": 64.1,
+  "frames": 1923,
+  "fps": 30,
+  "removed_seconds": 0.6,
+  "removed_original_range": [
+    56.733333333333334,
+    57.333333333333336
+  ],
+  "change": "Remove only silence between BCAAs announcement and original tier speech",
+  "announcement_unchanged": true,
+  "all_original_spoken_audio_samples_preserved": true,
+  "graphics_and_colors_preserved": true,
+  "color": "SDR Rec709",
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "longest_identical_presenter_run_frames": 1,
+  "presenter_vs_retained_frames_mean_error": 0.22939590916970012,
+  "audio_export_correlation": 0.999978336543226,
+  "decode_pass": true,
+  "sha256": "138d026f022a91b735a2751bfbaa3e125ec9444a0ab25bc9683edb685d9d6452",
+  "bytes": 51452593
+}
