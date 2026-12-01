@@ -1,0 +1,20 @@
+{
+  "video_stream_bit_identical_to_v2": true,
+  "video_stream_sha256": "SHA256=6fe2d285c8879501d71ccb52833befeac293c0ec8e3f4b05d4dfb85e9a4ba100",
+  "colors_unchanged": true,
+  "frames": 1941,
+  "duration_seconds": 64.7,
+  "resolution": "1080x1920",
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709",
+  "announcement_seconds": 1.1,
+  "generated_as_one_connected_phrase": true,
+  "standalone_ASR": "BCAAs.",
+  "context_removed": true,
+  "no_speech_overlap": true,
+  "original_explanations_preserved": true,
+  "extra_v3_wait_removed": true,
+  "decode_pass": true,
+  "sha256": "96833ceb51aa0e3820d5b45517f3cb7b6bb6ed59dc5ece65621d4a4033a62d84",
+  "bytes": 51096778
+}

@@ -1,0 +1,17 @@
+{
+  "voice": "af_nova",
+  "generation": "Single connected phrase in conversational context, then remove context. Not assembled from isolated letters.",
+  "phonemes": "n\u02c8\u025bkst \u02c8\u028cp, b\u02cci\u02d0s\u02cci\u02d0\u02cce\u026a\u02c8e\u026az.",
+  "duration": 1.1,
+  "context_cut_seconds": 0.88,
+  "speed": 0.95,
+  "time_stretch": false,
+  "pitch_shift": false,
+  "source_pronunciation_example": "https://open.video/@myprotein-com/v/bcaas-what-they-actually-do-in-your-muscle-nutritionist-explains-myprotein",
+  "research_audio": "Used only as pronunciation/rhythm reference; none reused in export.",
+  "video": "Exact v2 video stream copied without reencoding; v3 extra 1.2-second pause removed.",
+  "other_audio": "Original v2 host, effects and other announcements preserved",
+  "AI_only_item_name": true,
+  "no_overlap": true,
+  "paid_APIs_used": false
+}
