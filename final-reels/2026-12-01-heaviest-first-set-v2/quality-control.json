@@ -1,0 +1,30 @@
+{
+  "title": "Your first set should ALWAYS be your heaviest set",
+  "duration_seconds": 39.46666666666667,
+  "frames": 1184,
+  "resolution": "1080x1920",
+  "codecs": "HEVC hvc1/AAC",
+  "original_HDR_metadata_preserved": {
+    "color_space": "bt2020nc",
+    "color_transfer": "arib-std-b67",
+    "color_primaries": "bt2020",
+    "color_range": "tv"
+  },
+  "original_source_HDR_metadata": {
+    "color_space": "bt2020nc",
+    "color_transfer": "arib-std-b67",
+    "color_primaries": "bt2020",
+    "color_range": "tv"
+  },
+  "tone_mapping_used": false,
+  "creative_grading_used": false,
+  "source_color_mean_RGB_error_after_encode": 2.585637412981163,
+  "audio_stream_bit_identical_to_previous_edit": true,
+  "audio_sha256": "SHA256=6a873d58ce60d8e4df9aa0183947f038d9873a33654f09127c0015adee3c4cb7",
+  "cuts_and_subtitle_timing_unchanged": true,
+  "title_position": "Directly above tracked upper hair edge, same exact words in one compact line",
+  "title_visible_first_to_last": true,
+  "decode_pass": true,
+  "sha256": "3fad1b7edcce3142276c3c8779a5c56be8535bb21c58ac856c3f84bc557339dd",
+  "bytes": 21777736
+}
