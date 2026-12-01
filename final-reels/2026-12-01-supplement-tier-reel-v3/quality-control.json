@@ -1,0 +1,118 @@
+{
+  "title": "RANKING 9 SUPPLEMENTS",
+  "duration_seconds": 65.9,
+  "frames": 1977,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709, tone-mapped HLG source",
+  "voice": "Kokoro af_nova, previously chosen Nova",
+  "AI_only_item_names": true,
+  "no_voice_overlap": true,
+  "table": "Exact CSS and typography from saved protein-sources-tier-list-v4",
+  "reveal_after_original_spoken_tier": true,
+  "tiers": {
+    "Fat burners": "F",
+    "Electrolytes": "D",
+    "Creatine monohydrate": "S",
+    "Whey protein": "S",
+    "Caffeine": "A",
+    "Pre-workout": "B",
+    "Beta-alanine": "C",
+    "Mass gainer": "D",
+    "BCAAs": "F"
+  },
+  "subtitle_groups": 53,
+  "moving_presenter_during_AI": [
+    {
+      "item": 1,
+      "duration": 1.1666666666666667,
+      "mean_face_motion": 0.7824019607843137
+    },
+    {
+      "item": 2,
+      "duration": 1.1333333333333333,
+      "mean_face_motion": 0.6793434343434344
+    },
+    {
+      "item": 3,
+      "duration": 1.8666666666666667,
+      "mean_face_motion": 0.6419545454545454
+    },
+    {
+      "item": 4,
+      "duration": 1.1333333333333333,
+      "mean_face_motion": 0.5992424242424242
+    },
+    {
+      "item": 5,
+      "duration": 0.9666666666666667,
+      "mean_face_motion": 0.34211309523809524
+    },
+    {
+      "item": 6,
+      "duration": 1.1666666666666667,
+      "mean_face_motion": 0.9962990196078432
+    },
+    {
+      "item": 7,
+      "duration": 1.5,
+      "mean_face_motion": 0.4707007575757576
+    },
+    {
+      "item": 8,
+      "duration": 1.0,
+      "mean_face_motion": 0.35692528735632184
+    },
+    {
+      "item": 9,
+      "duration": 3.0,
+      "mean_face_motion": 0.5955711610486891
+    }
+  ],
+  "longest_identical_presenter_run_frames": 1,
+  "presenter_vs_source_mean_error": 0.2962712864609678,
+  "audio_export_correlation": 0.9998861467971807,
+  "decode_pass": true,
+  "pronunciation_overrides": {
+    "voice": "af_nova",
+    "spelling": "B - C - A - As",
+    "audible_units": "bee, see, ay, ayz",
+    "individually_generated_units": [
+      {
+        "letter": "B",
+        "phonemes": "b\u02c8i\u02d0,",
+        "start": 0.0,
+        "duration": 0.615
+      },
+      {
+        "letter": "C",
+        "phonemes": "s\u02c8i\u02d0,",
+        "start": 0.68,
+        "duration": 0.62
+      },
+      {
+        "letter": "A",
+        "phonemes": "\u02c8e\u026a,",
+        "start": 1.365,
+        "duration": 0.505
+      },
+      {
+        "letter": "As",
+        "phonemes": "\u02c8e\u026az.",
+        "start": 1.935,
+        "duration": 0.915
+      }
+    ],
+    "pause_between_units": 0.065,
+    "duration": 2.87,
+    "speed": 0.95,
+    "pitch_shift": false,
+    "time_stretch": false
+  },
+  "performance_pause_trim_frames": 10,
+  "previous_version_preserved": true,
+  "paid_APIs_used": false,
+  "sha256": "42d6fceef16c811f35db151248061ff650b3bee1601a6f908d4be7a0a65eb62c",
+  "bytes": 52183754
+}

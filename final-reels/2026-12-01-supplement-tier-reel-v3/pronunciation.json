@@ -1,0 +1,36 @@
+{
+  "voice": "af_nova",
+  "spelling": "B - C - A - As",
+  "audible_units": "bee, see, ay, ayz",
+  "individually_generated_units": [
+    {
+      "letter": "B",
+      "phonemes": "b\u02c8i\u02d0,",
+      "start": 0.0,
+      "duration": 0.615
+    },
+    {
+      "letter": "C",
+      "phonemes": "s\u02c8i\u02d0,",
+      "start": 0.68,
+      "duration": 0.62
+    },
+    {
+      "letter": "A",
+      "phonemes": "\u02c8e\u026a,",
+      "start": 1.365,
+      "duration": 0.505
+    },
+    {
+      "letter": "As",
+      "phonemes": "\u02c8e\u026az.",
+      "start": 1.935,
+      "duration": 0.915
+    }
+  ],
+  "pause_between_units": 0.065,
+  "duration": 2.87,
+  "speed": 0.95,
+  "pitch_shift": false,
+  "time_stretch": false
+}
