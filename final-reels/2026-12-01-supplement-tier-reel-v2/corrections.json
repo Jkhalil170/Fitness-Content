@@ -1,0 +1,16 @@
+[
+  {
+    "item": 7,
+    "phonemes": "b\u02c8e\u026a\u027e\u0259 \u02c8\u00e6l\u0259ni\u02d0n.",
+    "duration": 1.38,
+    "voice": "af_nova",
+    "speed": 0.95
+  },
+  {
+    "item": 9,
+    "phonemes": "b\u02c8i\u02d0 s\u02c8i\u02d0 \u02c8e\u026a \u02c8e\u026az.",
+    "duration": 1.67,
+    "voice": "af_nova",
+    "speed": 0.95
+  }
+]
