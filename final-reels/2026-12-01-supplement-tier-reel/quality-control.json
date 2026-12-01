@@ -1,0 +1,80 @@
+{
+  "title": "RANKING 9 SUPPLEMENTS",
+  "duration_seconds": 64.26666666666667,
+  "frames": 1928,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "codecs": "H264/AAC",
+  "color": "SDR Rec709, tone-mapped HLG source",
+  "voice": "Kokoro af_nova, previously chosen Nova",
+  "AI_only_item_names": true,
+  "no_voice_overlap": true,
+  "table": "Exact CSS and typography from saved protein-sources-tier-list-v4",
+  "reveal_after_original_spoken_tier": true,
+  "tiers": {
+    "Fat burners": "F",
+    "Electrolytes": "D",
+    "Creatine monohydrate": "S",
+    "Whey protein": "S",
+    "Caffeine": "A",
+    "Pre-workout": "B",
+    "Beta-alanine": "C",
+    "Mass gainer": "D",
+    "BCAAs": "F"
+  },
+  "subtitle_groups": 53,
+  "moving_presenter_during_AI": [
+    {
+      "item": 1,
+      "duration": 1.1666666666666667,
+      "mean_face_motion": 0.7824019607843137
+    },
+    {
+      "item": 2,
+      "duration": 1.1333333333333333,
+      "mean_face_motion": 0.6810353535353535
+    },
+    {
+      "item": 3,
+      "duration": 1.8666666666666667,
+      "mean_face_motion": 0.6419545454545454
+    },
+    {
+      "item": 4,
+      "duration": 1.1333333333333333,
+      "mean_face_motion": 0.5992424242424242
+    },
+    {
+      "item": 5,
+      "duration": 0.9666666666666667,
+      "mean_face_motion": 0.34211309523809524
+    },
+    {
+      "item": 6,
+      "duration": 1.1666666666666667,
+      "mean_face_motion": 0.9968872549019608
+    },
+    {
+      "item": 7,
+      "duration": 1.1666666666666667,
+      "mean_face_motion": 0.4315686274509804
+    },
+    {
+      "item": 8,
+      "duration": 1.0,
+      "mean_face_motion": 0.35692528735632184
+    },
+    {
+      "item": 9,
+      "duration": 1.3666666666666667,
+      "mean_face_motion": 0.3569375
+    }
+  ],
+  "longest_identical_presenter_run_frames": 1,
+  "presenter_vs_source_mean_error": 0.2964911825726141,
+  "audio_export_correlation": 0.999876026915312,
+  "decode_pass": true,
+  "paid_APIs_used": false,
+  "sha256": "de21c6dbdb52ff90c3584bb380aacfc994cd8db4081053ab6ce374cabb91cddf",
+  "bytes": 51046672
+}

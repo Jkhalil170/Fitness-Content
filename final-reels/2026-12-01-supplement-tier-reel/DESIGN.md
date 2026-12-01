@@ -1,0 +1,11 @@
+# Ranking9Supplements — exact saved v4 table
+
+User supplied protein-sources-tier-list-v4 2.MP4 exceeds transfer limit; use the saved original v4 render and its exact HTML/CSS already in workspace. This is disclosed to user. Reuse the table positions, sizes, colors, row order, borders, labels and Barlow fonts from that composition; no creative redesign. Original room, body proportions and full-frame moving footage from IMG6384 and IMG6385.
+
+1080×1920,30fps. Table x60 y1170 w960 h684; six touching114px rows S,A,B,C,D,F. Table background#191519, border#0a090a/#090809. Letter column154px, Arial60042px, text#282525. Exact colors S#f26073 A#f7ae77 B#f8d77a C#fbff79 D#bbff79 F#7eff78.
+
+Permanent middle title above table x120 y1038 w840 h110: RANKING9SUPPLEMENTS with spaces, exact text “RANKING 9 SUPPLEMENTS”, Barlow Condensed Black72px white, matching dark shadow/stroke. Captions x115 y875 w850 h135, Barlow Condensed Bold54px white uppercase, dark2.5px edge/shadow,3–6-word groups, max two lines. No yellow highlights.
+
+Supplement transparent photographic cutouts: 190×108 slots with165×72 images and18px white Barlow names. Slots left220+197×slot, top1173+113.5×row. Active cutout x390 y1183 w330 h300, image310×240 and38px uppercase white name. Active appears with AI voice, then fades/transfers to permanent row slot ONLY after Joseph finishes saying the tier. Previously revealed labels and images remain. Original reference entrance timings.
+
+Order: Fat burners F; Electrolytes D; Creatine monohydrate S; Whey protein S; Caffeine A; Pre-workout B; Beta-alanine C; Mass gainer D; BCAAs F. Nine new realistic generic supplement package cutouts with no real company branding. Local free Nova af_nova, same model/style102/speed.95 as latest approved food reel; narrator says only names. Joseph says all tiers and explanations. Native moving source footage during every announcement, no frame holds or repeated waiting loops. Remove false starts/repeated takes/long dead space and keep full sentence endings. Normal speed, no body/face or background changes. HLG properly tone mapped to SDRRec709. Original quiet pop effect, no copied reference audio or paid API. Originals and old exports preserved.

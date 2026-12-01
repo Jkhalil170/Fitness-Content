@@ -1,0 +1,11 @@
+{
+  "host_gain_db": 1.4300000000000002,
+  "host_input_lufs": "-22.99",
+  "mixed_peak": 0.794073634891577,
+  "voice": "af_nova",
+  "narration": "Only nine supplement names, no ratings or explanations",
+  "effects": "Original synthesized 160ms pop-whoosh; no audio copied from reference",
+  "no_voice_overlap_with_host": true,
+  "narration_time_stretch": false,
+  "pitch_shift": false
+}

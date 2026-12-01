@@ -1,0 +1,12 @@
+{
+  "voice": "af_nova",
+  "model": "Kokoro v1.0 82M ONNX",
+  "speed": 0.95,
+  "conditioning_style": 102,
+  "same_as_latest_food_reel": true,
+  "context_strategy": "Neutral context then supplement as final phrase; remove context, no following-name tails",
+  "model_license": "Apache-2.0",
+  "runner_license": "MIT",
+  "paid_services_used": false,
+  "only_supplement_names": true
+}

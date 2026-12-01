@@ -1,0 +1,80 @@
+{
+  "text": "Fat burners. Electrolytes. Creatine monohydrate. Whey protein. Caffeine. Pre-workout. Beta-alanine. Mass gainer. BCAAs.",
+  "words": [
+    {
+      "word": " Fat",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": " burners.",
+      "start": 0.24,
+      "end": 1.02
+    },
+    {
+      "word": " Electrolytes.",
+      "start": 1.46,
+      "end": 2.36
+    },
+    {
+      "word": " Creatine",
+      "start": 2.82,
+      "end": 3.2
+    },
+    {
+      "word": " monohydrate.",
+      "start": 3.2,
+      "end": 4.04
+    },
+    {
+      "word": " Whey",
+      "start": 4.78,
+      "end": 5.02
+    },
+    {
+      "word": " protein.",
+      "start": 5.02,
+      "end": 5.4
+    },
+    {
+      "word": " Caffeine.",
+      "start": 6.18,
+      "end": 6.72
+    },
+    {
+      "word": " Pre",
+      "start": 7.36,
+      "end": 7.4
+    },
+    {
+      "word": "-workout.",
+      "start": 7.4,
+      "end": 8.04
+    },
+    {
+      "word": " Beta",
+      "start": 8.64,
+      "end": 8.68
+    },
+    {
+      "word": "-alanine.",
+      "start": 8.68,
+      "end": 9.44
+    },
+    {
+      "word": " Mass",
+      "start": 9.96,
+      "end": 10.08
+    },
+    {
+      "word": " gainer.",
+      "start": 10.08,
+      "end": 10.72
+    },
+    {
+      "word": " BCAAs.",
+      "start": 11.08,
+      "end": 12.06
+    }
+  ]
+}

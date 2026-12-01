@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "duration": 64.26666666666667,
+  "samples": [
+    3.213,
+    9.64,
+    16.067,
+    22.493,
+    28.92,
+    35.347,
+    41.773,
+    48.2,
+    54.627,
+    61.053
+  ],
+  "tolerance": 2,
+  "strict": false,
+  "collapseStatic": true,
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 1,
+  "issueCount": 1,
+  "totalIssueCount": 1,
+  "truncated": false,
+  "issues": [
+    {
+      "code": "text_occluded",
+      "severity": "info",
+      "time": 48.2,
+      "selector": "#food-3 > span:nth-of-type(1)",
+      "message": "Text is hidden beneath an opaque element.",
+      "rect": {
+        "left": 463.95,
+        "top": 1253.91,
+        "right": 560.03,
+        "bottom": 1275.91,
+        "width": 96.08,
+        "height": 22
+      },
+      "containerSelector": "#active-7 > img:nth-of-type(1)",
+      "text": "Whey protein",
+      "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+      "coveredFraction": 1,
+      "lifetime": {
+        "start": 0,
+        "end": 64.26666666666667
+      },
+      "firstSeen": 48.2,
+      "lastSeen": 48.2,
+      "occurrences": 1,
+      "heldMs": 0,
+      "times": [
+        48.2
+      ]
+    }
+  ],
+  "_meta": {
+    "version": "0.10.4",
+    "updateAvailable": false,
+    "deprecated": true
+  }
+}
