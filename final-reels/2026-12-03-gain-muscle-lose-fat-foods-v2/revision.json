@@ -1,0 +1,19 @@
+{
+  "changes": {
+    "category_heading_y": {
+      "before": 64,
+      "after": 94
+    },
+    "gain_muscle_y": {
+      "before": 100,
+      "after": 130
+    },
+    "lose_fat_y": {
+      "before": 100,
+      "after": 130
+    }
+  },
+  "positions_stationary": true,
+  "all_other_layout_animation_timing_unchanged": true,
+  "source_HDR_colors_unchanged": true
+}
