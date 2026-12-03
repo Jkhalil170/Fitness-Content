@@ -1,0 +1,125 @@
+{
+  "fps": 30,
+  "frames": 394,
+  "duration": 13.133333333333333,
+  "source": "/workspace/attachments/1d1bf734-68ae-4605-9893-bfe01129360f/IMG_6406.MOV",
+  "reference": "/workspace/attachments/bd1a6b09-ad37-4551-b7f3-633a629900e7/SnapInsta.to_AQPnVDMIP0SYMnphj1iAtbppwM8RABg_INXJcAda9t31qDQhv3HXO567fqu-K2WXZJQCyVQtuNKi3YSbCURmmHfDNGNofM-OPcgpg9M.MP4",
+  "scenes": [
+    {
+      "category": "PROTEINS",
+      "gain_muscle": [
+        "Ground beef",
+        "Salmon",
+        "Whole eggs",
+        "Sardines"
+      ],
+      "lose_fat": [
+        "Chicken breast",
+        "Egg whites",
+        "White fish",
+        "Nonfat Greek yogurt"
+      ],
+      "source_start": 2.1,
+      "source_end": 5.533333333333333,
+      "start_frame": 0,
+      "frames": 103,
+      "start": 0.0,
+      "duration": 3.433333333333333,
+      "reveals": [
+        0.0,
+        0.7553333333333333,
+        1.5450000000000002,
+        2.3689999999999998
+      ]
+    },
+    {
+      "category": "FATS",
+      "gain_muscle": [
+        "Olive oil",
+        "Cashews",
+        "Peanut butter",
+        "Walnuts"
+      ],
+      "lose_fat": [
+        "Chia seeds",
+        "Pistachios",
+        "Edamame",
+        "Avocados"
+      ],
+      "source_start": 5.533333333333333,
+      "source_end": 8.933333333333334,
+      "start_frame": 103,
+      "frames": 102,
+      "start": 3.433333333333333,
+      "duration": 3.4,
+      "reveals": [
+        3.433333333333333,
+        4.181333333333333,
+        4.963333333333333,
+        5.779333333333333
+      ]
+    },
+    {
+      "category": "CARBS",
+      "gain_muscle": [
+        "White rice",
+        "Pasta",
+        "Bagels",
+        "Sourdough bread"
+      ],
+      "lose_fat": [
+        "Potatoes",
+        "Sweet potatoes",
+        "Strawberries",
+        "Apples"
+      ],
+      "source_start": 8.933333333333334,
+      "source_end": 12.299999999999999,
+      "start_frame": 205,
+      "frames": 101,
+      "start": 6.833333333333333,
+      "duration": 3.3666666666666667,
+      "reveals": [
+        6.833333333333333,
+        7.574,
+        8.348333333333333,
+        9.156333333333333
+      ]
+    },
+    {
+      "category": "SNACKS",
+      "gain_muscle": [
+        "Dates",
+        "Protein shake",
+        "Greek yogurt with granola",
+        "Trail mix"
+      ],
+      "lose_fat": [
+        "Salted popcorn",
+        "Carrots",
+        "Strawberries",
+        "Rice cakes"
+      ],
+      "source_start": 12.299999999999999,
+      "source_end": 15.233333333333333,
+      "start_frame": 306,
+      "frames": 88,
+      "start": 10.2,
+      "duration": 2.933333333333333,
+      "reveals": [
+        10.2,
+        10.845333333333333,
+        11.52,
+        12.224
+      ]
+    }
+  ],
+  "row_reveals": "Paired rows, fast photographic pop matching reference; all revealed pairs persist until category change",
+  "color": "Original camera HLG BT2020 HDR unchanged; new sRGB graphics only converted to HLG BT2020, reference white450nits for reference-style food pop readability",
+  "layout": "Full-frame footage, category above head left, gain-muscle and lose-fat columns on open right; mirrored relative to reference to suit presenter position",
+  "continuous_source": true,
+  "trim": {
+    "start": 2.1,
+    "end": 15.233333333333333
+  }
+}

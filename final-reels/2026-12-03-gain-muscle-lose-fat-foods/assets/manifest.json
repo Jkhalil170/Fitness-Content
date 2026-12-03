@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Ground beef",
+    "path": "assets/food/ground-beef.png",
+    "sheet": 0,
+    "cell": 0
+  },
+  {
+    "name": "Salmon",
+    "path": "assets/food/salmon.png",
+    "sheet": 0,
+    "cell": 1
+  },
+  {
+    "name": "Whole eggs",
+    "path": "assets/food/whole-eggs.png",
+    "sheet": 0,
+    "cell": 2
+  },
+  {
+    "name": "Sardines",
+    "path": "assets/food/sardines.png",
+    "sheet": 0,
+    "cell": 3
+  },
+  {
+    "name": "Chicken breast",
+    "path": "assets/food/chicken-breast.png",
+    "sheet": 0,
+    "cell": 4
+  },
+  {
+    "name": "Egg whites",
+    "path": "assets/food/egg-whites.png",
+    "sheet": 0,
+    "cell": 5
+  },
+  {
+    "name": "White fish",
+    "path": "assets/food/white-fish.png",
+    "sheet": 0,
+    "cell": 6
+  },
+  {
+    "name": "Nonfat Greek yogurt",
+    "path": "assets/food/nonfat-greek-yogurt.png",
+    "sheet": 0,
+    "cell": 7
+  },
+  {
+    "name": "Olive oil",
+    "path": "assets/food/olive-oil.png",
+    "sheet": 0,
+    "cell": 8
+  },
+  {
+    "name": "Cashews",
+    "path": "assets/food/cashews.png",
+    "sheet": 0,
+    "cell": 9
+  },
+  {
+    "name": "Peanut butter",
+    "path": "assets/food/peanut-butter.png",
+    "sheet": 0,
+    "cell": 10
+  },
+  {
+    "name": "Walnuts",
+    "path": "assets/food/walnuts.png",
+    "sheet": 0,
+    "cell": 11
+  },
+  {
+    "name": "Chia seeds",
+    "path": "assets/food/chia-seeds.png",
+    "sheet": 0,
+    "cell": 12
+  },
+  {
+    "name": "Pistachios",
+    "path": "assets/food/pistachios.png",
+    "sheet": 0,
+    "cell": 13
+  },
+  {
+    "name": "Edamame",
+    "path": "assets/food/edamame.png",
+    "sheet": 0,
+    "cell": 14
+  },
+  {
+    "name": "Avocados",
+    "path": "assets/food/avocados.png",
+    "sheet": 0,
+    "cell": 15
+  },
+  {
+    "name": "White rice",
+    "path": "assets/food/white-rice.png",
+    "sheet": 1,
+    "cell": 0
+  },
+  {
+    "name": "Pasta",
+    "path": "assets/food/pasta.png",
+    "sheet": 1,
+    "cell": 1
+  },
+  {
+    "name": "Bagels",
+    "path": "assets/food/bagels.png",
+    "sheet": 1,
+    "cell": 2
+  },
+  {
+    "name": "Sourdough bread",
+    "path": "assets/food/sourdough-bread.png",
+    "sheet": 1,
+    "cell": 3
+  },
+  {
+    "name": "Potatoes",
+    "path": "assets/food/potatoes.png",
+    "sheet": 1,
+    "cell": 4
+  },
+  {
+    "name": "Sweet potatoes",
+    "path": "assets/food/sweet-potatoes.png",
+    "sheet": 1,
+    "cell": 5
+  },
+  {
+    "name": "Strawberries",
+    "path": "assets/food/strawberries.png",
+    "sheet": 1,
+    "cell": 6
+  },
+  {
+    "name": "Apples",
+    "path": "assets/food/apples.png",
+    "sheet": 1,
+    "cell": 7
+  },
+  {
+    "name": "Dates",
+    "path": "assets/food/dates.png",
+    "sheet": 1,
+    "cell": 8
+  },
+  {
+    "name": "Protein shake",
+    "path": "assets/food/protein-shake.png",
+    "sheet": 1,
+    "cell": 9
+  },
+  {
+    "name": "Greek yogurt with granola",
+    "path": "assets/food/greek-yogurt-with-granola.png",
+    "sheet": 1,
+    "cell": 10
+  },
+  {
+    "name": "Trail mix",
+    "path": "assets/food/trail-mix.png",
+    "sheet": 1,
+    "cell": 11
+  },
+  {
+    "name": "Salted popcorn",
+    "path": "assets/food/salted-popcorn.png",
+    "sheet": 1,
+    "cell": 12
+  },
+  {
+    "name": "Carrots",
+    "path": "assets/food/carrots.png",
+    "sheet": 1,
+    "cell": 13
+  },
+  {
+    "name": "Strawberries",
+    "path": "assets/food/strawberries.png",
+    "sheet": 1,
+    "cell": 14
+  },
+  {
+    "name": "Rice cakes",
+    "path": "assets/food/rice-cakes.png",
+    "sheet": 1,
+    "cell": 15
+  }
+]

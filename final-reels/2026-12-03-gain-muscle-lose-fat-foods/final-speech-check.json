@@ -1,0 +1,122 @@
+[
+  {
+    "text": " Eat these proteins every day.",
+    "words": [
+      {
+        "word": " Eat",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": " these",
+        "start": 0.2,
+        "end": 0.66
+      },
+      {
+        "word": " proteins",
+        "start": 0.66,
+        "end": 1.36
+      },
+      {
+        "word": " every",
+        "start": 1.36,
+        "end": 2.14
+      },
+      {
+        "word": " day.",
+        "start": 2.14,
+        "end": 2.9
+      }
+    ]
+  },
+  {
+    "text": " Eat these fats every day.",
+    "words": [
+      {
+        "word": " Eat",
+        "start": 3.36,
+        "end": 3.66
+      },
+      {
+        "word": " these",
+        "start": 3.66,
+        "end": 4.12
+      },
+      {
+        "word": " fats",
+        "start": 4.12,
+        "end": 4.68
+      },
+      {
+        "word": " every",
+        "start": 4.68,
+        "end": 5.56
+      },
+      {
+        "word": " day.",
+        "start": 5.56,
+        "end": 6.28
+      }
+    ]
+  },
+  {
+    "text": " Eat these carbs every day.",
+    "words": [
+      {
+        "word": " Eat",
+        "start": 6.94,
+        "end": 7.04
+      },
+      {
+        "word": " these",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "word": " carbs",
+        "start": 7.52,
+        "end": 8.04
+      },
+      {
+        "word": " every",
+        "start": 8.04,
+        "end": 8.88
+      },
+      {
+        "word": " day.",
+        "start": 8.88,
+        "end": 9.64
+      }
+    ]
+  },
+  {
+    "text": " Eat these snacks every day.",
+    "words": [
+      {
+        "word": " Eat",
+        "start": 10.34,
+        "end": 10.4
+      },
+      {
+        "word": " these",
+        "start": 10.4,
+        "end": 10.86
+      },
+      {
+        "word": " snacks",
+        "start": 10.86,
+        "end": 11.42
+      },
+      {
+        "word": " every",
+        "start": 11.42,
+        "end": 12.32
+      },
+      {
+        "word": " day.",
+        "start": 12.32,
+        "end": 13.02
+      }
+    ]
+  }
+]

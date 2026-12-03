@@ -1,0 +1,7 @@
+# Gain muscle / Lose fat — supplied reference
+
+Use the full supplied 14.18-second reference as visual/motion standard: two columns of realistic background-free food cutouts, white uppercase labels with black edge, paired row pop-ins and persistent foods until category changes. No boxes, photo frames, black panels, subtitles, music or extra narration. The presenter is left in this source, so mirror the reference layout: category above presenter on left; image grid on the right, clear of face. Keep full body/frame proportions, normal speed, original room, source HLG BT2020 colors.
+
+1080×1920. Bebas Neue Regular to match narrow bold uppercase reference typography. Category center280 top64 size90 white with4px black edge. Column heads center670 and910, top100, size56: GAIN MUSCLE red#f51b36 and LOSE FAT green#08ee2e with3px black edge. Image boxes225×220 centered on670 and910 at row tops280,595,910,1225; labels below at y510,825,1140,1455, size42px white edge3, max217px width, wrap long names to two lines.
+
+Pair entry:0.14-second restrained scale pop .72→1.04→1.0, 40ms opacity entrance; no childish cartoon effects. Four pair reveals spread across each spoken phrase at0%,22%,45%,69%; first pair ready as speech begins. Reference pop sound isolated from stereo difference, never reference voice. Only speaker original Eat these [category] every day lines, in proteins→fats→carbs→snacks order. Trim to begin with first Eat, end after last complete day; no outro/tail.

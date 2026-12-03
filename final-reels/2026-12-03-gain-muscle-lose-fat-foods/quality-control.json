@@ -1,0 +1,110 @@
+{
+  "duration_seconds": 13.133333333333333,
+  "frames": 394,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "codecs": "HEVC hvc1 Main10/AAC",
+  "source_HDR_metadata_preserved": {
+    "color_space": "bt2020nc",
+    "color_transfer": "arib-std-b67",
+    "color_primaries": "bt2020",
+    "color_range": "tv"
+  },
+  "host_brightness_saturation_skin_tone_adjustments": false,
+  "host_tone_mapping": false,
+  "host_face_vs_original_base_mean_RGB_error": 0.529974234733118,
+  "host_face_RGB_channel_drift": [
+    0.011161744347023534,
+    -0.007560375326872789,
+    0.015232271958160282
+  ],
+  "continuous_moving_host_footage": true,
+  "longest_identical_presenter_run_frames": 1,
+  "audio_export_correlation": 0.9999615546531267,
+  "starts_with_first_Eat": true,
+  "first_speech_lead_seconds": 0.025146,
+  "ends_with_final_complete_day": true,
+  "final_word_tail_seconds": 0.04637533333333188,
+  "category_order": [
+    "Proteins",
+    "Fats",
+    "Carbs",
+    "Snacks"
+  ],
+  "food_placements": 32,
+  "food_lists": [
+    {
+      "category": "PROTEINS",
+      "gain_muscle": [
+        "Ground beef",
+        "Salmon",
+        "Whole eggs",
+        "Sardines"
+      ],
+      "lose_fat": [
+        "Chicken breast",
+        "Egg whites",
+        "White fish",
+        "Nonfat Greek yogurt"
+      ]
+    },
+    {
+      "category": "FATS",
+      "gain_muscle": [
+        "Olive oil",
+        "Cashews",
+        "Peanut butter",
+        "Walnuts"
+      ],
+      "lose_fat": [
+        "Chia seeds",
+        "Pistachios",
+        "Edamame",
+        "Avocados"
+      ]
+    },
+    {
+      "category": "CARBS",
+      "gain_muscle": [
+        "White rice",
+        "Pasta",
+        "Bagels",
+        "Sourdough bread"
+      ],
+      "lose_fat": [
+        "Potatoes",
+        "Sweet potatoes",
+        "Strawberries",
+        "Apples"
+      ]
+    },
+    {
+      "category": "SNACKS",
+      "gain_muscle": [
+        "Dates",
+        "Protein shake",
+        "Greek yogurt with granola",
+        "Trail mix"
+      ],
+      "lose_fat": [
+        "Salted popcorn",
+        "Carrots",
+        "Strawberries",
+        "Rice cakes"
+      ]
+    }
+  ],
+  "image_style": "New realistic transparent food cutouts, no boxes or photo backgrounds",
+  "reference_sound": {
+    "source": "/workspace/attachments/bd1a6b09-ad37-4551-b7f3-633a629900e7/SnapInsta.to_AQPnVDMIP0SYMnphj1iAtbppwM8RABg_INXJcAda9t31qDQhv3HXO567fqu-K2WXZJQCyVQtuNKi3YSbCURmmHfDNGNofM-OPcgpg9M.MP4",
+    "method": "Reference stereo L-R center cancellation; crop first isolated pop; short click-safe fades and constant gain only",
+    "reference_voice_not_reused": true,
+    "duration": 0.13260416666666666,
+    "peak": 0.13
+  },
+  "paid_APIs_used": false,
+  "original_uploads_preserved": true,
+  "decode_pass": true,
+  "sha256": "44afdfc4cc6e238a7b7a918ed55722eca16017700480693620efa6d6bf8c7a8f",
+  "bytes": 8390152
+}
